@@ -9,9 +9,12 @@
 4. If you have the classic white japanese PC Engine, proceed, otherwise you will need to make sure the pins you are going to solder are correct for your DUO/R/RX, Core or Super Grafx. 
 5. Find the `EMI Filters` near the `Mini-DIN Socket` where your controller connects to the console.
 6. There may be some excessive solder on the unpopulated middle pin of the filter - remove with some solder wick to ensure the pcb lies flat on the mainboard and the filter-pins are nicely sticking out the holes.
-7. Insulate the ISP Header from the bottom side of the pcb with tape and solder the `HuEverReset-PCB` to the 14 pins. Take care they make a good connection.
 
 ![HuEverReset pcb](https://github.com/ArcadeTV/HuEverReset/blob/main/HuEverReset_install_01.jpg?raw=true)
+
+7. Insulate the ISP Header from the bottom side of the pcb with tape and solder the `HuEverReset-PCB` to the 14 pins. Take care they make a good connection.
+
+![HuEverReset pcb](https://github.com/ArcadeTV/HuEverReset/blob/main/HuEverReset_brd_btm.png?raw=true)
 
 8. If you want to use the `acoustic feedback feature`, close `J1` and connect the positive pin of your piezo speaker to the `SPK` pad. I recommend a 200-300 Ohms resistor between the speaker's positive pin and the pad to lower its volume a bit.  You can connect a switch that opens and closes `J1` if you want more control over this feature. Otherwise leave `J1` open to disable the beeping.
 9. You may want to add a power LED to the console, but please don't go crazy and drill holes in your precious PC Engine. Instead tape and fill the existing cutouts with transparent hotglue and install your LED behind that.
