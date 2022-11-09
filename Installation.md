@@ -1,5 +1,3 @@
-## Installation
-
 1. Separate the `POWER BOARD` from the `HuEverReset-PCB`. 
 
 ![HuEverReset pcb](https://github.com/ArcadeTV/HuEverReset/blob/main/HuEverReset_brd.png?raw=true)
