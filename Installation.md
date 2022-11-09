@@ -26,7 +26,7 @@
 
 ---
 
-If you did well, you can switch on your PC Engine and fire up a game via your `TURBO EVERDRIVE`. You don't have to stand up from the couch any more to get back into the menu select a new game, just press the magic button combo:
+If you did well, you can switch on your PC Engine and fire up a game via your `TURBO EVERDRIVE`. You don't have to stand up from the couch any more to get back into the menu to select a new game, just press the magic button combo:
 
 `I`+`II`+`RUN`+`SELECT`
 
