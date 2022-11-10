@@ -1,4 +1,4 @@
-### Pinout
+## Pinout
 (Arduino pin numbers in parentheses)
 ```
 ATtiny84 ----------------
@@ -21,7 +21,6 @@ Jmp: Use Speaker (10) 02-|     |-13 (00) ENABLE (MiniDin 7)
 --- 
 
 ### Programming
-
 Use your favorite programmer to burn the provided HEX file to the IC. If you have no clue how to do that research these:
 * Programming ATtiny84 with Arduino as ISP
 * XGecu TL866II
@@ -30,7 +29,6 @@ Use your favorite programmer to burn the provided HEX file to the IC. If you hav
 ---
 
 ### Source Code
-
 The source code is available in the repository. Open it in the `Arduino IDE` and change it to your needs.
 
 You may want to install the `megaTinyCore` from the `board manager`.
