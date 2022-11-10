@@ -1,4 +1,4 @@
-*Pinout*
+### Pinout
 
 (Arduino pin numbers in parentheses)
 ```
@@ -18,7 +18,7 @@ Jmp: Use Speaker (10) 02-|     |-13 (00) ENABLE (MiniDin 7)
 | high:  0xD7
 | ext.:  0xFF
 | lock:  0xFF
-
+```
 --- 
 
 ### Programming
