@@ -1,4 +1,5 @@
-## Pinout
+*Pinout*
+
 (Arduino pin numbers in parentheses)
 ```
 ATtiny84 ----------------
